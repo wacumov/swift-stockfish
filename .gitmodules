@@ -1,0 +1,4 @@
+[submodule "Sources/CStockfish/Stockfish"]
+	path = Sources/CStockfish/Stockfish
+	url = https://github.com/official-stockfish/Stockfish.git
+	shallow = true
