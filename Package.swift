@@ -24,7 +24,6 @@ let package = Package(
                 .define("USE_PTHREADS"),
                 .define("USE_POPCNT"),
                 .define("USE_NEON", to: "8"),
-                // Fast in debug builds too.
                 .unsafeFlags(["-O3", "-Wno-shorten-64-to-32"]),
             ]
         ),
