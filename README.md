@@ -5,7 +5,7 @@
 ## Install
 
 ```swift
-.package(url: "https://github.com/wacumov/swift-stockfish.git", branch: "main")
+.package(url: "https://github.com/wacumov/swift-stockfish.git", from: "0.1.0")
 ```
 
 ## Networks
